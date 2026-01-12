@@ -1,0 +1,2 @@
+# Hyperparameter-Tuning-Model-Optimization-Diabetes-Prediction-DL
+A machine learning project focused on optimizing model performance through systematic hyperparameter tuning. Using the Pima Indians Diabetes dataset, this project benchmarks standard models (SVM, Random Forest, Logistic Regression) against optimized versions using GridSearchCV and RandomizedSearchCV to maximize classification accuracy.
